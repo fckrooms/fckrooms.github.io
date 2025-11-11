@@ -32,7 +32,7 @@ export const siteConfig: SiteConfig = {
 	favicon: [
 		// Leave this array empty to use the default favicon
 		{
-		   src: 'https://raw.githubusercontent.com/fckrooms/misc/refs/heads/main/fckrooms/fckrooms.png',    // Path of the favicon, relative to the /public directory
+		   src: '/favicon/favicon-dark-180.png',    // Path of the favicon, relative to the /public directory
 		   // theme: 'light',              // (Optional) Either 'light' or 'dark', set only if you have different favicons for light and dark mode
 		   // sizes: '32x32',              // (Optional) Size of the favicon, set only if you have favicons of different sizes
 		}
@@ -53,7 +53,7 @@ export const navBarConfig: NavBarConfig = {
 };
 
 export const profileConfig: ProfileConfig = {
-	avatar: "https://raw.githubusercontent.com/fckrooms/misc/refs/heads/main/fckrooms/fckrooms.png", // Relative to the /src directory. Relative to the /public directory if it starts with '/'
+	avatar: "https://raw.githubusercontent.com/fckrooms/misc/refs/heads/main/fckrooms/fckrooms.jpeg", // Relative to the /src directory. Relative to the /public directory if it starts with '/'
 	name: "Fckrooms",
 	bio: "Hoteles y moteles para disfrutar en pareja, trieja o incluso más. Habitaciones para el placer.",
 	links: [/*
